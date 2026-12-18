@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#07101f">
+  <meta name="robots" content="noindex,nofollow"><title>Unitech TV Repair Services Admin</title>
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="admin.css">
+  <script defer src="admin.js"></script>
+</head>
+<body>
+  <main>
+    <section class="login-shell" id="login-view">
+      <form class="login-card" id="login-form">
+        <a class="brand" href="/" aria-label="Open Unitech TV Repair Services website">
+          <img src="assets/mark.svg" width="44" height="44" alt="">
+          <span>Unitech TV Repair</span>
+        </a>
+        <p class="eyebrow">Website admin</p>
+        <h1>Sign in to edit the site.</h1>
+        <p class="intro">Use the private administrator account for the Unitech website.</p>
+        <label>Email address
+          <input type="email" name="email" autocomplete="username" required>
+        </label>
+        <label>Password
+          <input type="password" name="password" autocomplete="current-password" required>
+        </label>
+        <p class="message error" id="login-message" role="alert"></p>
+        <button class="button primary" type="submit">Sign in</button>
+        <a class="back-link" href="/">Return to website</a>
+      </form>
+    </section>
+
+    <section class="admin-shell" id="admin-view" hidden>
+      <aside>
+        <a class="brand" href="/" aria-label="Open Unitech TV Repair Services website">
+          <img src="assets/mark.svg" width="38" height="38" alt="">
+          <span>Unitech TV Repair</span>
+        </a>
+        <nav aria-label="Admin sections">
+          <a href="#business">Business details</a>
+          <a href="#homepage">Homepage text</a>
+          <a href="#options">TV brands</a>
+          <a href="#security">Password</a>
+        </nav>
+        <a class="view-site" href="/" target="_blank" rel="noopener">View website</a>
+      </aside>
+
+      <div class="workspace">
+        <header>
+          <div>
+            <p class="eyebrow">Website admin</p>
+            <h1>Site settings</h1>
+          </div>
+          <button class="button secondary" id="logout-button" type="button">Sign out</button>
+        </header>
+
+        <form id="content-form">
+          <section class="panel" id="business">
+            <div class="panel-heading">
+              <div><h2>Business details</h2><p>Used in the header, contact links and enquiry message.</p></div>
+              <span>Required</span>
+            </div>
+            <div class="fields">
+              <label>Business name<input name="name" required maxlength="80"></label>
+              <label>Contact email <span>(optional)</span><input name="email" type="email" maxlength="160"></label>
+              <label>Phone link<input name="phone" required maxlength="24" placeholder="+919701775558"></label>
+              <label>Phone shown to visitors<input name="phoneDisplay" required maxlength="30" placeholder="+91 97017 75558"></label>
+              <label>WhatsApp number<input name="whatsapp" inputmode="numeric" required maxlength="20" placeholder="919701775558"></label>
+              <label>Website domain<input name="intendedDomain" maxlength="120" placeholder="unitechtvrepair.in"></label>
+              <label>City or locality<input name="location" maxlength="120" placeholder="Add when confirmed"></label>
+              <label>Opening hours<input name="openingHours" maxlength="200" placeholder="Add when confirmed"></label>
+              <label class="wide">Business address<textarea name="address" rows="2" maxlength="300" placeholder="Add when confirmed"></textarea></label>
+              <label class="wide">Service areas<textarea name="serviceAreas" rows="2" maxlength="400" placeholder="Add confirmed areas separated by commas"></textarea></label>
+            </div>
+          </section>
+
+          <section class="panel" id="homepage">
+            <div class="panel-heading">
+              <div><h2>Homepage text</h2><p>Edit the main message and business introduction.</p></div>
+            </div>
+            <div class="fields">
+              <label class="wide">Small hero label<input name="heroEyebrow" maxlength="80"></label>
+              <label>Hero first line<input name="heroLine1" maxlength="80"></label>
+              <label>Hero highlighted line<input name="heroLine2" maxlength="80"></label>
+              <label class="wide">Hero description<textarea name="heroLead" rows="3" maxlength="300"></textarea></label>
+              <label>Desktop hero image path<input name="heroDesktopImage" maxlength="240" placeholder="assets/hero-technician-desktop.png"></label>
+              <label>Mobile hero image path<input name="heroMobileImage" maxlength="240" placeholder="assets/hero-technician-mobile.png"></label>
+              <label class="wide">About heading<input name="aboutHeading" maxlength="140"></label>
+              <label class="wide">About paragraph 1<textarea name="aboutBody1" rows="3" maxlength="500"></textarea></label>
+              <label class="wide">About paragraph 2<textarea name="aboutBody2" rows="3" maxlength="500"></textarea></label>
+              <label class="wide">Closing heading<input name="closingHeading" maxlength="160"></label>
+              <label class="wide">Browser title<input name="metaTitle" maxlength="160"></label>
+              <label class="wide">Search description<textarea name="metaDescription" rows="2" maxlength="300"></textarea></label>
+            </div>
+          </section>
+
+          <section class="panel" id="options">
+            <div class="panel-heading">
+              <div><h2>Supported TV brands</h2><p>Enter one brand per line for the scrolling brand gallery.</p></div>
+            </div>
+            <div class="fields">
+              <label>TV brands<textarea name="brands" rows="10"></textarea></label>
+            </div>
+          </section>
+
+          <div class="save-bar">
+            <p class="message" id="save-message" role="status"></p>
+            <button class="button primary" type="submit">Save website changes</button>
+          </div>
+        </form>
+
+        <section class="panel security-panel" id="security">
+          <div class="panel-heading">
+            <div><h2>Change admin password</h2><p>You will be signed out after the password changes.</p></div>
+          </div>
+          <form id="password-form" class="password-form">
+            <label>Current password<input name="currentPassword" type="password" autocomplete="current-password" required></label>
+            <label>New password<input name="newPassword" type="password" autocomplete="new-password" minlength="5" maxlength="128" required></label>
+            <label>Confirm new password<input name="confirmPassword" type="password" autocomplete="new-password" minlength="5" maxlength="128" required></label>
+            <p class="message" id="password-message" role="status"></p>
+            <button class="button secondary" type="submit">Change password</button>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
